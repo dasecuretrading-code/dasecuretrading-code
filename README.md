@@ -47,7 +47,7 @@ Academic group project completed as part of Idealnovate Africa — Data Analysis
 
 ## 🎓 Education and Certifications
 
-- Diploma in Data Analytics — In Progress
+- Diploma in Data Analytics — Idealnovate Africa, December 2026
 - Prompt Engineering for AI Applications — Alison, August 2026
 - Certificate of Participation in Data Analysis, Elementary Level — Idealnovate Africa, September 2026
 
