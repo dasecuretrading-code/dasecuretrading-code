@@ -74,12 +74,14 @@ Academic group project completed as part of Idealnovate Africa — Data Analysis
 - Prompt Engineering for AI Applications — Alison, August 2026
 - Certificate of Participation in Data Analysis, Elementary Level — Idealnovate Africa, September 2026
 
-## 🌱 Currently Learning
+## 🌱 Continuous Professional Development
 
 - Advanced SQL and MySQL
-- Power BI and data visualisation
-- Business Intelligence
-- Practical applications of Generative AI
+- Advanced Power BI and DAX
+- Excel and Power Pivot
+- Business Intelligence and Data Visualization
+- Data Automation
+- Practical Applications of Generative AI
 
 ## 🎯 Career Interests
 
