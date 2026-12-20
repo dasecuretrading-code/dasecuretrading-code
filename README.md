@@ -1,19 +1,23 @@
 # Hello, I'm OLADAPO AKIODE 👋
 
-### Entry-Level Data Analyst | Power BI | SQL | AI Prompt Engineering
+### Junior Data Analyst | Excel | Power BI | SQL | Power Pivot | DAX | AI Prompt Engineering
 
 Welcome to my GitHub profile!
 
-I am an aspiring Data Analyst with an interest in transforming raw data into meaningful insights that support better business decisions. I am also interested in Generative AI and Prompt Engineering.
+I am a Junior Data Analyst with a Diploma in Data Analytics and practical experience gained through academic and approved internship projects.
 
-I am developing my practical skills through academic projects, independent learning and hands-on exercises.
+I transform raw data into meaningful business insights using Microsoft Excel, Power BI, SQL, Power Pivot and DAX, with practical skills in data cleaning, relational data modeling, dashboard development and business reporting.
+
+I am passionate about data analytics, business intelligence, artificial intelligence and solving business problems through data-driven decisions.
 
 ## 📊 Data Analytics Skills
 
 - **Power BI:** Data cleaning, Power Query, data modelling, dashboards and reporting.
 - **SQL / MySQL:** Database creation, data exploration, filtering, grouping and aggregation.
 - **Data Analysis:** Data preparation, analysis, interpretation and business insights.
-- **Excel:** Data handling and basic analysis.
+- **Microsoft Excel:** Advanced formulas, PivotTables, PivotCharts, data cleaning and dashboard development.
+- **Power Pivot:** Relational data modeling, table relationships and business intelligence.
+- **DAX:** Measures, calculated columns, KPI calculations and data aggregation.
 
 ## 🤖 AI Skills
 
@@ -44,6 +48,25 @@ Academic group project completed as part of Idealnovate Africa — Data Analysis
 - Used SQL queries to explore customer information and subscription outcomes.
 - Applied filtering, GROUP BY, HAVING, aggregate functions and conditional statements.
 - Examined customer subscription patterns and campaign performance.
+
+## 💼 Internship Project
+
+### Olist Brazilian E-Commerce Analysis
+
+**Tools:** Microsoft Excel, Power Pivot and DAX
+
+**Status:** Completed and approved — December 2026.
+
+- Analyzed 99,441 orders and 96,096 unique customers.
+- Analyzed R$13.59 million in product sales.
+- Worked with nine datasets and seven active table relationships.
+- Developed five KPIs and eleven analytical charts.
+- Evaluated payment preferences, delivery performance and customer satisfaction.
+- Produced a technical and business analysis report.
+
+<img width="1117" height="791" alt="Olist_Dashboard png" src="https://github.com/user-attachments/assets/4866a896-820d-461e-b552-fe04d225ca43" />
+
+
 
 ## 🎓 Education and Certifications
 
