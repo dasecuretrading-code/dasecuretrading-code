@@ -73,6 +73,7 @@ Academic group project completed as part of Idealnovate Africa — Data Analysis
 - Certified Professional Diploma in Data Analysis** — Idealnovate Africa / Product Design University, December 2026.
 - Prompt Engineering for AI Applications — Alison, August 2026
 - Certificate of Participation in Data Analysis, Elementary Level — Idealnovate Africa, September 2026
+- [View My Professional Certificates](https://github.com/dasecuretrading-code/professional-certifications)
 
 ## 🌱 Continuous Professional Development
 
